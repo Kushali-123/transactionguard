@@ -137,4 +137,4 @@ Example: a declined $314 night-time grocery payment (89% fraud chance) was pushe
 2. Create the environment: `python -m venv .venv`, activate it, then `pip install pandas duckdb scikit-learn xgboost matplotlib seaborn jupyter`.
 3. Run the notebooks in order: `notebooks/01_eda.ipynb`, then `notebooks/02_model_v2.ipynb`. [Kittu: check these names match yours, then delete this note]
 
-All design choices, with the alternatives considered and the evidence, are in [`DECISIONS.md`](DECISIONS.md).
+All design choices, with the alternatives considered and the evidence, are in [`DECISIONS.md`](Decisions.md).
